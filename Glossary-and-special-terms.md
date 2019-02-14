@@ -1,8 +1,8 @@
 Owner - this could be any person that has downloaded the application wether it be a person borrowing the book or a person loaning their book to another person.
 
-+
-+
-+
+{nbsp} +
+{nbsp} +
+{nbsp} +
 +
 +
 +
@@ -21,4 +21,3 @@ Scribd, by Scribd - https://www.scribd.com/? &utm_medium=cpc&utm_source=adwords_
 
 open source license apache license 
 link: https://opensource.org/licenses/Apache-2.0
-
