@@ -1,9 +1,12 @@
 Owner - this could be any person that has downloaded the application wether it be a person borrowing the book or a person loaning their book to another person.
 
-\n
-\n
-\n
-\n
+Activity - a state in the application where a task is done, etc a add-book activity refers to the popup where it asks the owner to add a book.
+
+ISBN - a number that uniquely identifies a books by its title and version (ISBN does cannot distinguish between different copies of the same book).
+
+
+
+
 
 Related competitive products:
 
