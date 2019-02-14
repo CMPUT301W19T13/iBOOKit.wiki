@@ -1,0 +1,8 @@
+* [Home](https://github.com/CMPUT301W19T13/iBOOKit/wiki)
+* [Use Cases](https://github.com/CMPUT301W19T13/iBOOKit/wiki/Use-Cases)
+* [Story Board] ()
+* [UI Design & Prototype]()
+* [Release Planning]()
+* [Why our app? The "WoW" Feauture] ()
+* [Special terms (Glossary)] ()
+* [License] ()
