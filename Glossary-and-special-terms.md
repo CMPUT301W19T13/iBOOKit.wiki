@@ -1,17 +1,16 @@
 Owner - this could be any person that has downloaded the application wether it be a person borrowing the book or a person loaning their book to another person.
 
-
-
-
-
-
-
-
-
-
-
-
-
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
+#
 
 Related competitive products:
 
