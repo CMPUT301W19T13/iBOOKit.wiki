@@ -1,6 +1,6 @@
 ## Below are the use cases, starting with the "WOW" feature of our app, followed by the other user-stories.
 
-| Name | User gets recommendation |
+| Name | User book recommndation |
 | :---         |:---        |
 | ID | 00.00.1010 |
 | Goals | Predict user choices and recommend other books based on that|
