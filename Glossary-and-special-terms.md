@@ -46,7 +46,3 @@ Link: https://app.overdrive.com
 Goodreads, takes in pictures of book covers and gives the user the ratings for that book.    
 Link: https://www.goodreads.com
 
-
-+
-open source license apache license 
-link: https://opensource.org/licenses/Apache-2.0
