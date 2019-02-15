@@ -1,4 +1,4 @@
-## Below are the use cases, starting with the "WOW" feature of our app, followed by the other user-stories.
+## Below is the use cases, starting with the "WOW" feature of our app.
 
 | Name | User book recommndation |
 | :---         |:---        |
