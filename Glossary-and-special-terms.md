@@ -1,3 +1,5 @@
+## Glossary Terms:
+
 Owner - this could be any person that has downloaded the application wether it be a person borrowing the book or a person loaning their book to another person.
 
 Activity - a state in the application where a task is done, etc a add-book activity refers to the popup where it asks the owner to add a book.
@@ -18,12 +20,9 @@ Status - In this case it refers to the state of a book wether its available or u
 
 
 
-+
-
-#
 
 
-Competitive products:
+## Competitive products:
 
 Barter.li, a website that lets people borrow, trade, or swap books with other users  
 Link: http://barter.li
