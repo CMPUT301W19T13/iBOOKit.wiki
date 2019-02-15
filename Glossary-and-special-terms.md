@@ -6,10 +6,15 @@ ISBN - a number that uniquely identifies a books by its title and version (ISBN 
 
 Scanner - the phone camera will be used as a scanner in our application
 
+ListView - A area that displays the books your account is associated with which you can scroll up and down to view more owned books.
 
-/Users/joe/Desktop/Screen Shot 2019-01-15 at 10.52.05 AM.png
+Request me - Refers to all the books that other owners are requesting to borrow from you
 
+I request - Refers to all the books you are requesting to borrow from other owners. 
 
+++
+++
+++
 
 
 Related competitive products:
