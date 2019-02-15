@@ -1,5 +1,5 @@
 ## Find the license for the app iBOOKit below
-## Open source MIT license (MIT)
+## [Open source MIT license (MIT)](https://opensource.org/licenses/MIT)
 
 Copyright © 2019 <Joe Xu, Ritvik Khanna, Khalil Zhou, Zisen Zhou, Jiazhen Li, Chongzheng Chen>
 
