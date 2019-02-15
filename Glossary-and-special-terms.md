@@ -8,9 +8,13 @@ Scanner - the phone camera will be used as a scanner in our application
 
 ListView - A area that displays the books your account is associated with which you can scroll up and down to view more owned books.
 
-Request me - Refers to all the books that other owners are requesting to borrow from you
+Request-me - Refers to all the books that other owners are requesting to borrow from you
 
-I request - Refers to all the books you are requesting to borrow from other owners. 
+I-request - Refers to all the books you are requesting to borrow from other owners. 
+
+Status - In this case it refers to the state of a book wether its available or unavailable to be lended to other users.
+
+
 
 +
 
