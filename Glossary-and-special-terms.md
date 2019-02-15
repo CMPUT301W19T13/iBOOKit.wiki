@@ -12,6 +12,8 @@ Request-me - Refers to all the books that other owners are requesting to borrow 
 
 I-request - Refers to all the books you are requesting to borrow from other owners. 
 
+my-book - A page where it shows all of the books owned the the user
+
 Status - In this case it refers to the state of a book wether its available or unavailable to be lended to other users.
 
 
