@@ -1,6 +1,6 @@
 * [Home](https://github.com/CMPUT301W19T13/iBOOKit/wiki)
 * [Use Cases](https://github.com/CMPUT301W19T13/iBOOKit/wiki/Use-Cases)
-* [User Story Rationale]()
+* [User Story Rationale](https://github.com/CMPUT301W19T13/iBOOKit/wiki/User-Story-Rationale)
 * [Story Board & UI Prototype](https://github.com/CMPUT301W19T13/iBOOKit/wiki/Story-board-&-UI-Prototype)
 * [Release Planning](https://github.com/CMPUT301W19T13/iBOOKit/wiki/Release-Planning)
 * [Special terms (Glossary)](https://github.com/CMPUT301W19T13/iBOOKit/wiki/Glossary-and-special-terms)
