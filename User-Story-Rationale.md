@@ -1,5 +1,5 @@
 ## All the user stories rationale posted on e-class
-**Books**
+### Books
 
 US 01.01.01 
 As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN)
@@ -30,7 +30,7 @@ US 01.07.01
 So that owner can delete the unwanted book from the list.
 
 
-**User profile**
+### User profile
 
 US 02.01.01 
 As an owner or borrower, I want a profile with a unique username and my contact information.
@@ -45,7 +45,7 @@ US 02.03.01
 So that the owner/borrower can search for other owner/borrower’s profile.
 
 
-**Searching**
+### Searching
 
 US 03.01.01
  As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords.
@@ -56,7 +56,7 @@ As a borrower, I want search results to show each book not currently accepted or
 So that borrower can see the details of the chosen books searched.
 
 
-**Requesting**
+### Requesting
 
 US 04.01.01
  As a borrower, I want to request a book that is not currently accepted or borrowed.
@@ -75,7 +75,7 @@ As an owner, I want to view all the requests on one of my books.
 So that owner can deal with the requests.
 
 
-**Accepting**
+### Accepting
 
 US 05.01.01
  As an owner, I want to accept a request on one of my books. (Any other requests are declined.)
@@ -94,7 +94,7 @@ As a borrower, I want to view a list of books I have requested that are accepted
 So that the borrower has the option to see the information of accepted books.
 
 
-**Borrowing**
+### Borrowing
 
 US 06.01.01
  As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
@@ -109,7 +109,7 @@ As a borrower, I want to view a list of books I am borrowing, each book with its
 So that the borrower has an option to see the information of the borrowing books.
 
 
-**Returning**
+### Returning
 
 US 07.01.01 
 As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.
@@ -120,7 +120,7 @@ As an owner, I want to receive a returned book by scanning the book ISBN code to
 So that the return is confirmed and the book is ready to be “available”
 
 
-**Photographs**
+### Photographs
 
 US 08.01.01 
 As an owner, I want to optionally attach a photograph to a book of mine.
@@ -135,7 +135,7 @@ US 08.03.01
 So that the photograph can be viewed separately.
 
 
-**Location**
+### Location
 
 US 09.01.01
  As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.
@@ -146,7 +146,7 @@ US 09.02.01
 So that the borrower know where to finish the borrowing.
 
 
-**"Wow"**
+### "Wow"
 
 As a borrower, I want to see the recommendation for the books to borrow based on my habits. 
 So that the borrower knows what kind of book he/she likes to read and get better user experience.
