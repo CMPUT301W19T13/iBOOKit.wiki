@@ -4,7 +4,7 @@ For the interface mock ups, the separate images of each page have been uploaded.
 
 Click on the link below to be redirected to the mock ups page.
 
-
+**NOTE: Due to some features chrome downloads empty pdf's. Either use firefox or Internet Explorer to download the filed**
 
 * [Interface Mock Ups](https://github.com/CMPUT301W19T13/iBOOKit/raw/master/Interface%20mockup%20and%20story%20board/interface%20mockups.pdf)
 
