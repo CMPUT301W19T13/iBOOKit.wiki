@@ -3,6 +3,5 @@
 * [Story Board]()
 * [UI Design & Prototype]()
 * [Release Planning](https://github.com/CMPUT301W19T13/iBOOKit/wiki/Release-Planning)
-* [Why our app? The "WoW" Feauture]()
 * [Special terms (Glossary)](https://github.com/CMPUT301W19T13/iBOOKit/wiki/Glossary-and-special-terms)
 * [License]()
