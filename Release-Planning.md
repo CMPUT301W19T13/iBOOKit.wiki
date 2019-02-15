@@ -1,7 +1,7 @@
 # Release Planning
 
 ## Project Part - 4
-### Story points expressed in square brackets []
+### Story points expressed in square brackets [] that is the difficulty level of each story according to the base story level which has been set up as US 01.01.01 [1] where it's the base difficulty level is set to 1.
 ##### MUST DO
 
 
