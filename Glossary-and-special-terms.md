@@ -12,9 +12,9 @@ Request me - Refers to all the books that other owners are requesting to borrow 
 
 I request - Refers to all the books you are requesting to borrow from other owners. 
 
-++
-++
-++
++
+
+#
 
 
 Related competitive products:
