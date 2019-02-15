@@ -4,4 +4,4 @@
 * [Story Board & UI Prototype](https://github.com/CMPUT301W19T13/iBOOKit/wiki/Story-board-&-UI-Prototype)
 * [Release Planning](https://github.com/CMPUT301W19T13/iBOOKit/wiki/Release-Planning)
 * [Special terms / (Glossary) and information sources](https://github.com/CMPUT301W19T13/iBOOKit/wiki/Glossary-and-special-terms)
-* [License](https://github.com/CMPUT301W19T13/iBOOKit/wiki/License)
+* [LICENSE](https://github.com/CMPUT301W19T13/iBOOKit/wiki/License)
