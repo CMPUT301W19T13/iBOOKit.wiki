@@ -26,17 +26,17 @@ Competitive products:
 Barter.li, a website that lets people borrow, trade, or swap books with other users
 Link: http://barter.li
 
+Hoo.gy, a website that is made for trading or swapping books, specifically aimed at university students that want to find textbooks.
+Link: https://www.peerby.com
+
+
 Related products:
 
 BoocShare, a website that lets users upload books and distributes them amongst a chosen group. Also provides special techniques for people with disabilities that prevent them from reading.
 link: https://www.bookshare.org/cms/
 
-
-
-
-
-
-
+OverDrive, an application that allows you to borrow ebooks and audio books.
+Link: https://app.overdrive.com
 
 
 
