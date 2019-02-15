@@ -4,7 +4,7 @@ Activity - a state in the application where a task is done, etc a add-book activ
 
 ISBN - a number that uniquely identifies a books by its title and version (ISBN does cannot distinguish between different copies of the same book).
 
-Scanner - the phone camera will be used as a scanner in our application
+Scanner - the phone camera will be used and is referred to as the scanner in our application. 
 
 ListView - A area that displays the books your account is associated with which you can scroll up and down to view more owned books.
 
