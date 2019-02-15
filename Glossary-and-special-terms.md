@@ -24,6 +24,7 @@ Status - In this case it refers to the state of a book wether its available or u
 
 ## Competitive products:
 
+
 Barter.li, a website that lets people borrow, trade, or swap books with other users  
 Link: http://barter.li
 
@@ -35,6 +36,7 @@ Link: https://meet.libbyapp.com/?gclid=EAIaIQobChMIhqTQ9Le-4AIVsyCtBh2HuAIrEAAYA
 
 
 ## Related products:
+
 
 BoocShare, a website that lets users upload books and distributes them amongst a chosen group. Also provides special techniques for people with disabilities that prevent them from reading.  
 link: https://www.bookshare.org/cms/
