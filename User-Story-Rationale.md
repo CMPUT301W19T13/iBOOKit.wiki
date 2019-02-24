@@ -1,20 +1,20 @@
 ## All the user stories rationale posted on e-class
 ### Books
 
-US 01.01.01 
-As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN)
+US 01.01.01
+ As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN)
 So that the information of the book is added and is ready to borrow
 
-US 01.02.01 
-As an owner, I want the book description by scanning it off the book (at least the ISBN).
+US 01.02.01
+ As an owner, I want the book description by scanning it off the book (at least the ISBN).
 So that there is a new way to fill the information of the book
 
-US 01.03.01 
-As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed.
+US 01.03.01
+ As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed.
 So that borrower and owner can know the progress of a book.
 
-US 01.04.01 
-As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.
+US 01.04.01
+ As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.
 So that owner can check the borrow information of the book
 
 US 01.05.01
@@ -32,8 +32,8 @@ So that owner can delete the unwanted book from the list.
 
 ### User profile
 
-US 02.01.01 
-As an owner or borrower, I want a profile with a unique username and my contact information.
+US 02.01.01
+ As an owner or borrower, I want a profile with a unique username and my contact information.
 So that each owner/borrower have a unique profile and lists. 
 
 US 02.02.01
@@ -51,8 +51,8 @@ US 03.01.01
  As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords.
 So that borrower can find appropriate books with the input keyword information
 
-US 03.02.01 
-As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status.
+US 03.02.01
+ As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status.
 So that borrower can see the details of the chosen books searched.
 
 
@@ -62,16 +62,16 @@ US 04.01.01
  As a borrower, I want to request a book that is not currently accepted or borrowed.
 So that borrower can do a request with not currently accepted or borrowed books.
 
-US 04.02.01 
-As a borrower, I want to view a list of books I have requested, each book with its description, and owner username.
+US 04.02.01
+ As a borrower, I want to view a list of books I have requested, each book with its description, and owner username.
 So that borrower can check the details of books he/she has asked for request. 
 
-US 04.03.01 
-As an owner, I want to be notified of a request.
+US 04.03.01
+ As an owner, I want to be notified of a request.
 So that owner can see the request and deal with it.
 
-US 04.04.01 
-As an owner, I want to view all the requests on one of my books.
+US 04.04.01
+ As an owner, I want to view all the requests on one of my books.
 So that owner can deal with the requests.
 
 
@@ -89,8 +89,8 @@ US 05.03.01
  As a borrower, I want to be notified of an accepted request.
 So that borrower can prepare for fetching the book.
 
-US 05.04.01 
-As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.
+US 05.04.01
+ As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.
 So that the borrower has the option to see the information of accepted books.
 
 
@@ -111,23 +111,23 @@ So that the borrower has an option to see the information of the borrowing books
 
 ### Returning
 
-US 07.01.01 
-As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.
+US 07.01.01
+ As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.
 So that the status of the borrowed book is changed to available.
 
-US 07.02.01 
-As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
+US 07.02.01
+ As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
 So that the return is confirmed and the book is ready to be “available”
 
 
 ### Photographs
 
-US 08.01.01 
-As an owner, I want to optionally attach a photograph to a book of mine.
+US 08.01.01
+ As an owner, I want to optionally attach a photograph to a book of mine.
 So that owner’s book can have a unique appearance.
 
-US 08.02.01 
-As an owner, I want to delete any attached photograph for a book of mine.
+US 08.02.01
+ As an owner, I want to delete any attached photograph for a book of mine.
 So that the attached photograph can be deleted.
 
 US 08.03.01
