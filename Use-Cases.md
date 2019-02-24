@@ -13,5 +13,5 @@
 |            | 4. System compares the keyword with the categories' name and if they match then add the weight of this category of recommendation.|
 |            
 |Alternate Flows | No alternate flows
-| Exception | 3|
+| Exception | ||
 
