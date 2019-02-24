@@ -5,3 +5,4 @@
 * [Release Planning](https://github.com/CMPUT301W19T13/iBOOKit/wiki/Release-Planning)
 * [Special terms / (Glossary) and information sources](https://github.com/CMPUT301W19T13/iBOOKit/wiki/Glossary-and-special-terms)
 * [LICENSE](https://github.com/CMPUT301W19T13/iBOOKit/wiki/License)
+* [UML DIAGRAM](https://github.com/CMPUT301W19T13/iBOOKit/wiki/UML-Diagram)
