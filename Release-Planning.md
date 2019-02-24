@@ -21,6 +21,9 @@
 
 Below attached is the release planning for the project 4 & 5 deadlines
 
+[[https://github.com/CMPUT301W19T13/iBOOKit/blob/master/Release%20planning/1624ffdb521249eff8c880f66a3ccd94-0.png]]
+[[https://github.com/CMPUT301W19T13/iBOOKit/blob/master/Release%20planning/1624ffdb521249eff8c880f66a3ccd94-1.png]]
+
 
 
 
