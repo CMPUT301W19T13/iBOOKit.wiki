@@ -148,7 +148,21 @@ So that the borrower know where to finish the borrowing.
 
 ### "Wow"
 
-As a borrower, I want to see the recommendation for the books to borrow based on my habits. 
+US 10.01.01
+ As a borrower, I want to see the recommendation for the books to borrow based on my habits. 
 So that the borrower knows what kind of book he/she likes to read and get better user experience.
+
+### Additional Features (Could Do)
+
+US 10.02.01
+ As a user I want to be able to rotate my screen without loss of any information and have the layouts displayed in an orderly manner so that I can use the app in my preferred layout.
+
+US 10.03.01
+ As a user I want to be able to switch to night mode i.e. get rid of blue light effect so that I can reduce strain on the eyes
+
+US 10.04.01
+ As a user, I want to be able to see a tutorial of how the app works, so that I can have an easy time using the app without much if's and but's.
+
+
 
 
