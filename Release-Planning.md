@@ -12,7 +12,7 @@
 * ccid - ritvik
 * ccid - chongzhe
 
-### Team - For WOW Feature
+### Team - For WOW Feature (After Project 4)
 * ccid - jlx
 * ccid - zisen
 * ccid - jiazhen2
