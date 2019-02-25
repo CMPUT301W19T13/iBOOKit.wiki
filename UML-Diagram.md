@@ -1,1 +1,1 @@
-[[https://github.com/CMPUT301W19T13/iBOOKit/blob/master/Uml/project_part3_uml.png]]
+[[https://github.com/CMPUT301W19T13/iBOOKit/blob/master/Uml/project_part3.png]]
