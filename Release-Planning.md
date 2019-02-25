@@ -1,6 +1,6 @@
 # Release Planning
 
-## The work will be managed of 2 exclusive teams. 
+## The work will be managed by 2 exclusive teams. 
 
 ### Team 1 (Coding Java/Firebase(Database & Authentication)) 
 * ccid - jlx
