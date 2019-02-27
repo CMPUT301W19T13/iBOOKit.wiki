@@ -16,7 +16,7 @@
 |            | 7. The recommendations are updated after every search so that the user does not see the same recommendation.|
 |            | 8. The user at any point can choose not to see recommendations from a particular genre and as a result no books of that genre will be in the list where as the program will pick the next top most genre after removing the selected genre.|
 |Alternate Flows | No alternate flows|
-| Exceptions 1 |If the user has a account |
+| Exceptions 1|If the user has a account |
 |           1.1|User signs in|
 |           1.2|System returns to step 2|
 |            3| In case of more than 3 categories with high points up to 6 categories the program randomly picks any 3 of those categories and shows books from those categories| 
