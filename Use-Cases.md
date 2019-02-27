@@ -19,6 +19,7 @@
 | Exceptions 1 |If the user has a account |
 |           1.1|User signs in|
 |           1.2|System returns to step 2|
-|            6 |If the weight values of at least 6 categories reach the threshold value then the weight value of these categories will be reset to a value slightly higher than the highest not-reach-threshold values.|  
 |            3| In case of more than 3 categories with high points up to 6 categories the program randomly picks any 3 of those categories and shows books from those categories| 
+|            6 |If the weight values of at least 6 categories reach the threshold value then the weight value of these categories will be reset to a value slightly higher than the highest not-reach-threshold values.|  
+
 
