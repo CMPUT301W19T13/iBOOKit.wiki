@@ -1,6 +1,6 @@
 # Release Planning
 
-## The work will be managed by 2 exclusive teams. 
+## The work will be managed by 2 exclusive teams until 03.11.2019 (Project 4 - Deadline)
 
 ### Team 1 (Coding Java/Firebase(Database & Authentication)) 
 * ccid - jlx
@@ -19,12 +19,17 @@ Below attached is the release planning for the project 4 & 5 deadlines combined
 
 ## Release Planning: Post Project 4 - Updated 03.10.2019 (Below)
 
-### Team - For WOW Feature (After Project 4)
+### Team - For WOW Feature
+* ccid - zijun4
+* ccid - ritvik
+
+### Team - Optimization and pending coding work
 * ccid - jlx
 * ccid - zisen
 * ccid - jiazhen2
-* ccid - zijun4
-* ccid - ritvik
+
+### Team - UML (Any UML related issues)
+* ccid - chongzhe
 
 [[https://github.com/CMPUT301W19T13/iBOOKit/blob/master/Release%20planning/releaseplanningproject4.png]]
 
