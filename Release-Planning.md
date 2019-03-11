@@ -26,6 +26,8 @@ Below attached is the release planning for the project 4 & 5 deadlines combined
 * ccid - zijun4
 * ccid - ritvik
 
+[[https://github.com/CMPUT301W19T13/iBOOKit/blob/master/Release%20planning/releaseplanningproject4.png]]
+
 
 
 
