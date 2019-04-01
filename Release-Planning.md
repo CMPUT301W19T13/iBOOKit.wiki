@@ -33,6 +33,8 @@ Below attached is the release planning for the project 4 & 5 deadlines combined
 
 [[https://github.com/CMPUT301W19T13/iBOOKit/blob/master/Release%20planning/releaseplanningproject4.png]]
 
+## Release Planning: All above user stories completed except could do
+
 
 
 
